@@ -49,7 +49,7 @@
 - psniff (packet analyzer)
 
 ## 🤖 Public Projects (AI-assisted)
-N/A (for now)
+- N/A (for now)
 ---
 
 ## 📈 GitHub Stats
