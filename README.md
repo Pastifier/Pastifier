@@ -13,9 +13,6 @@
 👋 Hi, I’m @Pastifier  
 👀 Interested in Graphics Programming and Game Dev  
 📫 Reach me: therealemran.design@gmail.com  
-<!--
-⚡ Fun Fact: Hover over ![this icon] to learn about SIMD!
--->
 
 ---
 
@@ -43,6 +40,16 @@
   </a>
 </div>
 
+---
+## ❤️ Public Projects (No AI code gen)
+- LagAMat (custom SIMD linear algebra library)
+- miniRT (CPU Raytracer)
+- minishell (unix shell)
+- ft_irc (IRC server)
+- psniff (packet analyzer)
+
+## 🤖 Public Projects (AI-assisted)
+N/A (for now)
 ---
 
 ## 📈 GitHub Stats
