@@ -41,15 +41,23 @@
 </div>
 
 ---
+
+## 📚 Learning/Toy Projects
+> [!NOTE]
+> In learning projects, AI (LLM's) is used sparingly, and FOR RESEARCH/RESOURCE-FETCHING purposes ONLY. There will be a README.md in each repo-root to explain how is used to enhance the learning process (e.g. Looked up which pins are hooked to what port of the ATMEGA328p on the Arduino UNO, Used an agent to locate specific registers on the data-sheet, etc). I do NOT recommend generating code using LLM's when learning a new concept, but I also do NOT own you.
+- Baremetal Embedded
 ## ❤️ Public Projects (No AI code gen)
+> [!NOTE]
+> In some of those projects, GenAI was used to create the README. However, no art or images were fabricated or generated using GenAI
 - LagAMat (custom SIMD linear algebra library)
 - miniRT (CPU Raytracer)
 - minishell (unix shell)
 - ft_irc (IRC server)
-- psniff (packet analyzer)
 
 ## 🤖 Public Projects (AI-assisted)
-- N/A (for now)
+> [!NOTE]
+> LLM's and agents are progressing at a, frankly, terrifying rate. Must get with the times... Must get with the times... 🥲
+- psniff (packet analyzer)
 ---
 
 ## 📈 GitHub Stats
