@@ -44,7 +44,7 @@
 
 ## 📚 Learning/Toy Projects
 > [!NOTE]
-> In learning projects, AI (LLM's) is used sparingly, and FOR RESEARCH/RESOURCE-FETCHING purposes ONLY. There will be a README.md in each repo-root to explain how is used to enhance the learning process (e.g. Looked up which pins are hooked to what port of the ATMEGA328p on the Arduino UNO, Used an agent to locate specific registers on the data-sheet, etc). I do NOT recommend generating code using LLM's when learning a new concept, but I also do NOT own you.
+> In learning projects, AI (LLM's) is used sparingly, and FOR RESEARCH/RESOURCE-FETCHING purposes ONLY. There will be a README.md in each repo-root to explain how AI is used to enhance the learning process (e.g. Looked up which pins are hooked to what port of the ATMEGA328p on the Arduino UNO, Used an agent to locate specific registers on the data-sheet, etc). I do NOT recommend generating code using LLM's when learning a new concept, but I also do NOT own you.
 - Baremetal Embedded
 ## ❤️ Public Projects (No AI code gen)
 > [!NOTE]
